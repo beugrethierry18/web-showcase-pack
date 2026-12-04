@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>About me</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main>
+      <h1>About me</h1>
+      <p>
+        Hi, I'm Thierry. I’m learning web development and enjoy building simple,
+        useful, and creative web pages.
+      </p>
+      <h2>My interests and skills</h2>
+      <ul>
+        <li>Web development</li>
+        <li>Creative problem-solving</li>
+        <li>Learning new technologies</li>
+      </ul>
+      <button id="color-button" type="button">Surprise me!</button>
+    </main>
+    <script>
+      const colorButton = document.querySelector("#color-button");
+
+      colorButton.addEventListener("click", () => {
+        const randomColor = `hsl(${Math.floor(Math.random() * 360)}, 80%, 88%)`;
+        document.documentElement.style.setProperty(
+          "--background-color",
+          randomColor,
+        );
+      });
+    </script>
+  </body>
+</html>

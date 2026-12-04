@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>How we can help</title>
+    <style>
+      h1 {
+        text-align: center;
+      }
+
+      h2 {
+        text-align: center;
+      }
+
+      .help-images {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 24px;
+        max-width: 1100px;
+        margin: 32px auto;
+        padding: 0 24px;
+      }
+
+      .help-images article img {
+        display: block;
+        width: 100%;
+        aspect-ratio: 4 / 3;
+        object-fit: cover;
+      }
+
+      .help-images article h3 {
+        margin: 16px 0 8px;
+      }
+
+      .help-images article p {
+        margin: 0 0 16px;
+        line-height: 1.5;
+      }
+
+      .help-images article button {
+        padding: 10px 16px;
+        border: 0;
+        background: #000;
+        color: #fff;
+        font: inherit;
+        cursor: pointer;
+      }
+
+      .help-images article button:hover {
+        background: #333;
+      }
+
+      .help-images article button:focus-visible {
+        outline: 3px solid #555;
+        outline-offset: 3px;
+      }
+
+      @media (max-width: 600px) {
+        .help-images {
+          grid-template-columns: 1fr;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>How we can help</h1>
+    </header>
+    <main>
+      <div class="help-images">
+        <article>
+          <img
+            src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=900&q=80"
+            alt="Colleagues sharing ideas around a table"
+          />
+          <h3>Make a plan that fits</h3>
+          <p>
+            Set a clear goal and build a practical plan around what matters to
+            you.
+          </p>
+          <button type="button">Learn more</button>
+        </article>
+        <article>
+          <img
+            src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=900&q=80"
+            alt="A small team listening and contributing during a discussion"
+          />
+          <h3>Learn from experts</h3>
+          <p>
+            Get helpful advice, useful tools, and guidance grounded in
+            experience.
+          </p>
+          <button type="button">Learn more</button>
+        </article>
+        <article>
+          <img
+            src="https://images.unsplash.com/photo-1528605248644-14dd04022da1?auto=format&fit=crop&w=900&q=80"
+            alt="Friends gathered together around a table"
+          />
+          <h3>Grow with a community</h3>
+          <p>
+            Meet people on a similar path, share ideas, and keep each other
+            moving.
+          </p>
+          <button type="button">Learn more</button>
+        </article>
+      </div>
+    </main>
+  </body>
+</html>
